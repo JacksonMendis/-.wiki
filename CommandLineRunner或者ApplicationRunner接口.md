@@ -1,0 +1,3 @@
+容器启动成功后的最后一步回调.
+接口被用作将其加入spring容器中时执行其run方法。多个CommandLineRunner可以被同时执行在同一个spring上下文中并且执行顺序是以order注解的参数顺序一致。
+如果你需要访问ApplicationArguments去替换掉字符串数组，可以考虑使用ApplicationRunner类。
