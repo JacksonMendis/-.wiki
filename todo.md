@@ -1,0 +1,1 @@
+[虚拟机栈](https://github.com/JacksonMendis/-/wiki/%E5%B1%80%E9%83%A8%E5%8F%98%E9%87%8F%E8%A1%A8-%E8%99%9A%E6%8B%9F%E6%9C%BA%E6%A0%88)
