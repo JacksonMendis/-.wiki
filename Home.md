@@ -7,4 +7,3 @@ Welcome to the - wiki!
 [java基础](https://github.com/JacksonMendis/-/wiki/java-%E5%9F%BA%E7%A1%80)
 
 [spring-session](https://github.com/JacksonMendis/-/wiki/spring-session)
-[企业登录](https://github.com/JacksonMendis/-/wiki/corp-login)
