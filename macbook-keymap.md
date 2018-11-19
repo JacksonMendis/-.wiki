@@ -9,3 +9,8 @@ command shift D : 保存到书签-所有页面
 idea
 command F12 : reInport project
 ```
+
+```
+mac
+F10 : 查询引用
+```
