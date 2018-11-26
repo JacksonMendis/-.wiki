@@ -7,7 +7,16 @@ command shift D : 保存到书签-所有页面
 
 ```
 idea
-command F12 : reInport project
+command F12 : : reInport project
+shift + command + , : structure
+shift + command + M :maven Projects 
+shift + command + P : project 
+shift + option + S : analyze models Dependency 
+
+
+
+
+ 
 ```
 
 ```
