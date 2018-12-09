@@ -1,1 +1,1 @@
-[锁分类](https://github.com/JacksonMendis/-/wiki/tx-1)
+[锁分类](https://github.com/JacksonMendis/-/wiki/tx-1) : 共享锁/排他锁 行级/表级 
