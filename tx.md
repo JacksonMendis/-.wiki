@@ -3,5 +3,5 @@
 
 
 
-[锁机制详情](https://github.com/JacksonMendis/-/wiki/tx-1)
+[锁机制详情](https://github.com/JacksonMendis/-/wiki/锁机制详情)
 
