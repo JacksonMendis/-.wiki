@@ -17,3 +17,5 @@ Welcome to the - wiki!
 [uml](https://github.com/JacksonMendis/-/wiki/uml)
 
 [tx](https://github.com/JacksonMendis/-/wiki/tx)
+
+[日志检测](https://github.com/JacksonMendis/-/wiki/日志匹配)
