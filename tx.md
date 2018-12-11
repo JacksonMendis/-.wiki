@@ -7,5 +7,5 @@
 
 [什么时候使用同步锁 什么时候使用CAS非阻塞锁](https://github.com/JacksonMendis/-/wiki/同步锁和非阻塞锁)
 
-[锁的隔离性 和事务的隔离级别](https://github.com/JacksonMendis/-/wiki/锁的隔离性 和事务的隔离级别)
+[锁的隔离性和事务的隔离级别](https://github.com/JacksonMendis/-/wiki/锁的隔离性和事务的隔离级别)
 
