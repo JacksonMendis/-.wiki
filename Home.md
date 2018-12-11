@@ -18,4 +18,6 @@ Welcome to the - wiki!
 
 [tx](https://github.com/JacksonMendis/-/wiki/tx)
 
+[AOP](https://github.com/JacksonMendis/-/wiki/aop)
+
 [日志检测](https://github.com/JacksonMendis/-/wiki/日志匹配)
