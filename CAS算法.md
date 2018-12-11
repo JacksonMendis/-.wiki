@@ -1,5 +1,6 @@
 keyWord : 无锁非阻塞算法 乐观锁 [volatile和CAS](volatile和CAS)
 
+参考: [java多线程编程之volatile和CAS](https://www.jianshu.com/p/cd4744d799e4)
 
 ------
 
