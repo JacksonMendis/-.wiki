@@ -11,3 +11,5 @@
 
 [spring事务-数据库事务-数据库锁](https://github.com/JacksonMendis/-/wiki/spring事务-数据库事务-数据库锁)
 
+[对象锁和spring事务](https://github.com/JacksonMendis/-/wiki/对象锁和spring事务)
+
