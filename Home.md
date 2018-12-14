@@ -21,3 +21,5 @@ Welcome to the - wiki!
 [AOP](https://github.com/JacksonMendis/-/wiki/aop)
 
 [日志检测](https://github.com/JacksonMendis/-/wiki/日志匹配)
+
+[Function](https://github.com/JacksonMendis/-/wiki/Function)
