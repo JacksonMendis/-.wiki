@@ -6,7 +6,7 @@ Welcome to the - wiki!
 [spring-session](https://github.com/JacksonMendis/-/wiki/spring-session)|[account](https://github.com/JacksonMendis/-/wiki/account)|[mock](https://github.com/JacksonMendis/-/wiki/mock)
 [spring-boot](https://github.com/JacksonMendis/-/wiki/spring-boot)|[uml](https://github.com/JacksonMendis/-/wiki/uml)|[tx](https://github.com/JacksonMendis/-/wiki/tx)
 [AOP](https://github.com/JacksonMendis/-/wiki/aop)|[日志检测](https://github.com/JacksonMendis/-/wiki/日志匹配)|[Function](https://github.com/JacksonMendis/-/wiki/Function)
-[Streams-API](https://github.com/JacksonMendis/-/wiki/Streams-API)
+[Streams-API](https://github.com/JacksonMendis/-/wiki/Streams-API)|[集合框架](https://github.com/JacksonMendis/-/wiki/集合框架)
 
 
 
