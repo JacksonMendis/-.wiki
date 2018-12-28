@@ -12,6 +12,7 @@ shift + command + , : structure
 shift + command + M :maven Projects 
 shift + command + P : project 
 shift + option + S : analyze models Dependency 
+option + command + M : 代码提取成方法
 
 ```
 
